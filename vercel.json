@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "cd artifacts/tg-bots && npm install && npx next build",
+  "outputDirectory": "artifacts/tg-bots/.next",
+  "installCommand": "cd artifacts/tg-bots && npm install"
+}
